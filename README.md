@@ -96,7 +96,7 @@ A task management project focused on organizing tasks and improving productivity
 
 - **Purpose:** Manage tasks and keep work organized.
 - **Focus:** Productivity and task organization.
-- **Repository:** [TaskForge](https://github.com/abhideveloper9753/TaskForge)
+- **Repository:** [TaskForge](https://github.com/abhideveloper9753/TaskForge-Project-Management-System)
 
 ### 💰 Expense Tracker
 
@@ -113,14 +113,6 @@ A hotel booking website built using web development technologies.
 - **Technologies:** HTML, CSS, JavaScript, Bootstrap, PHP, MySQL.
 - **Focus:** Hotel information and booking-related functionality.
 - **Repository:** [Hotel Booking Website](https://github.com/abhideveloper9753/Hotel-Booking)
-
-### 📝 Blogify — Blogging Platform
-
-A full-stack blogging platform built using Django and MySQL.
-
-- **Technologies:** Python, Django, MySQL, HTML, CSS, JavaScript.
-- **Focus:** Blogging and full-stack web development.
-- **Repository:** [Blogify](https://github.com/abhideveloper9753/Blogify)
 
 ---
 
