@@ -1,16 +1,14 @@
 
 <p align="center">
-  <img src="./github-banner.png" alt="Abhi Gautam - Full Stack Developer" width="100%" />
+  <img src="./github-banner.png" alt="Abhi Gautam - Full Stack Developer Banner" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Abhi Gautam</h1>
 
-<h3 align="center">
-  Full Stack Developer | Frontend Specialist | Problem Solver
-</h3>
+<h3 align="center">Full Stack Developer | Frontend Specialist | Problem Solver</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Frontend+Developer;React+%26+Tailwind+CSS;MERN+Stack+Learner;DSA+with+C%2B%2B;Building+Projects+and+Learning+Every+Day" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;React+%26+Next.js+Developer;Frontend+Specialist;DSA+with+C%2B%2B;Building+Projects+and+Learning+Every+Day" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -29,14 +27,14 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Pursuing **MCA in Information Technology at JIIT Noida**
-- 💻 Interested in **Full Stack Development and Frontend Engineering**
-- ⚛️ Working with **React, JavaScript, Tailwind CSS, and Next.js**
-- 🧠 Practicing **Data Structures and Algorithms using C++**
-- 🌱 Currently learning **MERN Stack Development**
-- 🚀 Interested in building useful, scalable, real-world applications
-- 🤝 Open to collaborating on interesting projects and open-source contributions
-- 🎯 Goal: Become a skilled software developer and build impactful products
+- 🎓 Pursuing MCA in Information Technology at JIIT Noida.
+- 💻 Interested in full-stack development and frontend engineering.
+- ⚛️ Working with React, JavaScript, Next.js, and Tailwind CSS.
+- 🧠 Practicing Data Structures and Algorithms using C++.
+- 🌱 Learning and improving my full-stack development skills.
+- 🚀 Interested in building practical, real-world web applications.
+- 🤝 Open to collaborating on projects and open-source contributions.
+- 🎯 Goal: Become a skilled software developer and build impactful products.
 
 ---
 
@@ -92,35 +90,37 @@
 
 ## 🚀 Featured Projects
 
+### 📋 TaskForge — Task Management
+
+A task management project focused on organizing tasks and improving productivity.
+
+- **Purpose:** Manage tasks and keep work organized.
+- **Focus:** Productivity and task organization.
+- **Repository:** [TaskForge](https://github.com/abhideveloper9753/TaskForge)
+
+### 💰 Expense Tracker
+
+A personal expense tracking project for organizing expenses and understanding spending.
+
+- **Purpose:** Track expenses and manage personal finances.
+- **Focus:** Expense records and spending overview.
+- **Repository:** [Expense Tracker](https://github.com/abhideveloper9753/Expense-Tracker)
+
 ### 🏨 Hotel Booking Website
 
-A hotel booking website built with frontend web technologies.
+A hotel booking website built using web development technologies.
 
-- **Technologies:** HTML, CSS, JavaScript, Bootstrap, PHP, MySQL
-- **Highlights:** Hotel information, booking-related interface, and database integration
+- **Technologies:** HTML, CSS, JavaScript, Bootstrap, PHP, MySQL.
+- **Focus:** Hotel information and booking-related functionality.
 - **Repository:** [Hotel Booking Website](https://github.com/abhideveloper9753/Hotel-Booking)
 
 ### 📝 Blogify — Blogging Platform
 
-A full-stack blogging platform built with Django and MySQL.
+A full-stack blogging platform built using Django and MySQL.
 
-- **Technologies:** Python, Django, MySQL, HTML, CSS, JavaScript
-- **Highlights:** Blog management and full-stack web development
+- **Technologies:** Python, Django, MySQL, HTML, CSS, JavaScript.
+- **Focus:** Blogging and full-stack web development.
 - **Repository:** [Blogify](https://github.com/abhideveloper9753/Blogify)
-
-### 🛒 E-commerce Management System
-
-A management system developed using Java.
-
-- **Technologies:** Java
-- **Highlights:** Practice with application logic and object-oriented programming
-
-### 🍔 Burgers Cafe
-
-A responsive food-themed frontend application.
-
-- **Technologies:** React, Tailwind CSS
-- **Highlights:** Component-based UI development and responsive layouts
 
 ---
 
@@ -128,7 +128,7 @@ A responsive food-themed frontend application.
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=abhideveloper9753&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhideveloper9753&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhideveloper9753&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </p>
 
 ---
@@ -159,12 +159,12 @@ A responsive food-themed frontend application.
 
 ## 🎯 Current Goals
 
-- Strengthen my full-stack development skills
-- Improve problem-solving and DSA in C++
-- Build and deploy real-world web applications
-- Explore AI integration in web applications
-- Contribute to open-source projects
-- Prepare for software development opportunities
+- Strengthen my full-stack development skills.
+- Improve problem-solving and DSA using C++.
+- Build and deploy real-world web applications.
+- Explore AI integration in web applications.
+- Contribute to open-source projects.
+- Prepare for software development opportunities.
 
 ---
 
@@ -178,7 +178,7 @@ A responsive food-themed frontend application.
     <img src="https://img.shields.io/badge/GitHub-abhideveloper9753-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
   <a href="mailto:abhigautam1357@gmail.com">
-    <img src="https://img.shields.io/badge/Email-abhigautam1357%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://x.com/AbhiGau90208112">
     <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
