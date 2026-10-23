@@ -1,105 +1,201 @@
-![Banner](https://camo.githubusercontent.com/c1dcb74cc1c1835b1d716f5051499a2814c683c806b15f04b0eba492863703e9/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966)
 
-<h1 align="center">Hi 👋, I'm <b>Abhi Gautam</b></h1>
+<p align="center">
+  <img src="./github-banner.png" alt="Abhi Gautam - Full Stack Developer" width="100%" />
+</p>
+
+<h1 align="center">Hi 👋, I'm Abhi Gautam</h1>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=38BDF8&width=500&lines=Full+Stack+Developer;Frontend+Specialist;Problem+Solver+%26+DSA+in+C%2B%2B;MERN+Stack+Learner;Always+Learning+New+Tech" alt="Typing SVG"/>
+  Full Stack Developer | Frontend Specialist | Problem Solver
 </h3>
 
----
-
-## 🙋‍♂️ About Me  
-
-- 🎓 Pursuing **MCA in Information Technology** at **JIIT Noida**  
-- 🖥 Skilled in **Frontend Development (HTML, CSS, JavaScript, React, Tailwind CSS)**  
-- 🧩 Strong foundation in **Data Structures & Algorithms (C++)**  
-- 🚀 Currently learning **MERN Stack Development**  
-- 🛠 Worked on:  
-  - **Hotel Booking Website** (HTML, CSS, JS, Bootstrap)  
-  - **Blogify** – Full Stack Blogging Platform (Django, Python, MySQL, HTML, CSS, JS)  
-- 💡 I believe in **learning fast, building real-world projects, and solving problems**  
-- 🤝 Looking to collaborate on **Open Source Projects**  
-
----
-
-
-## 🛠 Tech Stack  
-
-### 🌐 Frontend  
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)  
-
-### ⚙️ Backend  
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) 
-![Python](https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=yellow) 
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)  
-
-### 🗄️ Database  
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)  
-
-### 💡 Programming  
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)  
-
-### 🔧 Tools & Platforms  
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) 
-![VS Code](https://img.shields.io/badge/VSCode-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) 
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)  
-
-
----
-
-## 🏆 GitHub Trophies  
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=abhideveloper9753&theme=tokyonight&no-frame=false&no-bg=true&margin-w=15" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Frontend+Developer;React+%26+Tailwind+CSS;MERN+Stack+Learner;DSA+with+C%2B%2B;Building+Projects+and+Learning+Every+Day" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/abhideveloper9753">
+    <img src="https://img.shields.io/badge/GitHub-Abhi%20Gautam-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/abhi-gautam-246260257/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:abhigautam1357@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
 ---
 
-## 📊 GitHub Stats  
+## 👨‍💻 About Me
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhideveloper9753&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="180px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhideveloper9753&layout=compact&theme=tokyonight" alt="Top Languages" height="180px"/>
-</p>  
+- 🎓 Pursuing **MCA in Information Technology at JIIT Noida**
+- 💻 Interested in **Full Stack Development and Frontend Engineering**
+- ⚛️ Working with **React, JavaScript, Tailwind CSS, and Next.js**
+- 🧠 Practicing **Data Structures and Algorithms using C++**
+- 🌱 Currently learning **MERN Stack Development**
+- 🚀 Interested in building useful, scalable, real-world applications
+- 🤝 Open to collaborating on interesting projects and open-source contributions
+- 🎯 Goal: Become a skilled software developer and build impactful products
 
 ---
 
-## 🔥 GitHub Streak  
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=abhideveloper9753&theme=tokyonight&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak"/>
+## 🛠️ Tech Stack
+
+### 🌐 Frontend Development
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+</p>
+
+### ⚙️ Backend Development
+
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+</p>
+
+### 🗄️ Databases
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
+
+### 💡 Programming & DSA
+
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+</p>
+
+### 🔧 Tools & Platforms
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
 ---
 
-## 📈 Contribution Graph  
+## 🚀 Featured Projects
+
+### 🏨 Hotel Booking Website
+
+A hotel booking website built with frontend web technologies.
+
+- **Technologies:** HTML, CSS, JavaScript, Bootstrap, PHP, MySQL
+- **Highlights:** Hotel information, booking-related interface, and database integration
+- **Repository:** [Hotel Booking Website](https://github.com/abhideveloper9753/Hotel-Booking)
+
+### 📝 Blogify — Blogging Platform
+
+A full-stack blogging platform built with Django and MySQL.
+
+- **Technologies:** Python, Django, MySQL, HTML, CSS, JavaScript
+- **Highlights:** Blog management and full-stack web development
+- **Repository:** [Blogify](https://github.com/abhideveloper9753/Blogify)
+
+### 🛒 E-commerce Management System
+
+A management system developed using Java.
+
+- **Technologies:** Java
+- **Highlights:** Practice with application logic and object-oriented programming
+
+### 🍔 Burgers Cafe
+
+A responsive food-themed frontend application.
+
+- **Technologies:** React, Tailwind CSS
+- **Highlights:** Component-based UI development and responsive layouts
+
+---
+
+## 📊 GitHub Statistics
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhideveloper9753&theme=tokyo-night&radius=16" alt="GitHub Activity Graph"/>
-</p>  
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=abhideveloper9753&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhideveloper9753&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
 ---
 
-## 🚀 Featured Projects  
+## 🔥 GitHub Streak
 
-🔗 [**Hotel Booking Website**](https://github.com/abhideveloper9753/Hotel-Booking)  
-💻 *Frontend project built with HTML, CSS, JavaScript, and Bootstrap.*  
-
-🔗 [**Blogify**](https://github.com/abhideveloper9753/Blogify)  
-⚡ *Full Stack Blogging Platform using Django, Python, MySQL, and frontend technologies.*  
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=abhideveloper9753&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
-## 🌍 Connect With Me  
+## 🏆 GitHub Trophies
 
-[![Linkedin Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhi-gautam-246260257/)  
-[![GitHub Badge](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhideveloper9753)  
-[![Gmail Badge](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhigautam1357@gmail.com)  
-[![Twitter Badge](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/AbhiGau90208112)  
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=abhideveloper9753&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" alt="GitHub Trophies" />
+</p>
 
 ---
 
-⭐️ From [**Abhi Gautam**](https://github.com/abhideveloper9753) | *Learning • Building • Growing*  
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhideveloper9753&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Graph" />
+</p>
+
+---
+
+## 🎯 Current Goals
+
+- Strengthen my full-stack development skills
+- Improve problem-solving and DSA in C++
+- Build and deploy real-world web applications
+- Explore AI integration in web applications
+- Contribute to open-source projects
+- Prepare for software development opportunities
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/abhi-gautam-246260257/">
+    <img src="https://img.shields.io/badge/LinkedIn-Abhi%20Gautam-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/abhideveloper9753">
+    <img src="https://img.shields.io/badge/GitHub-abhideveloper9753-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="mailto:abhigautam1357@gmail.com">
+    <img src="https://img.shields.io/badge/Email-abhigautam1357%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://x.com/AbhiGau90208112">
+    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>💻 Learn • Build • Solve • Grow</b>
+</p>
+
+<p align="center">
+  <i>"Turning ideas into real-world projects and learning something new every day."</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! Have a great day.
+</p>
+
