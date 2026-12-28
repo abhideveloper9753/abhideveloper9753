@@ -20,6 +20,7 @@ Currently pursuing MCA at Jaypee Institute of Information Technology (JIIT), Noi
 - **ORM:** Prisma
 - **Tools & Platforms:** Git, GitHub, VS Code, Vercel, Postman
 - **Core Concepts:** DSA, OOP, DBMS, SDLC, Role-Based Access Control
+- - **AI & Machine Learning:** Machine Learning Fundamentals, PyTorch, Generative AI, Large Language Models (LLMs), Prompt Engineering, Retrieval-Augmented Generation (RAG), AI Integration
 
 ## 💼 Experience
 
@@ -35,10 +36,10 @@ Currently pursuing MCA at Jaypee Institute of Information Technology (JIIT), Noi
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| **LeadFlow CRM** | CRM platform for lead management, sales tracking, customer interactions, team assignments, Kanban sales pipelines, follow-up reminders, role-based access, and dashboard analytics. | React.js, Tailwind CSS, Zustand, TanStack Query, Node.js, Express.js, MongoDB |
+| **LeadFlow CRM** | CRM platform for lead management, sales tracking, customer interactions, team assignments, Kanban sales pipelines, follow-up reminders, role-based access, and dashboard analytics. [Live Demo](https://leadflow-crm-seven-tau.vercel.app/)| React.js, Tailwind CSS, Zustand, TanStack Query, Node.js, Express.js, MongoDB |
 | [**TaskForge**](https://github.com/abhideveloper9753/TaskForge-Project-Management-System) | Full-stack project management platform featuring project tracking, task management, team collaboration, role-based access, and interactive dashboards. [Live Demo](https://project-management-gs.vercel.app/) | Next.js, TypeScript, Tailwind CSS, Node.js, Express.js, MongoDB, Firebase |
 | **AI Readiness Audit** | Web-based assessment platform designed to evaluate organizational AI readiness through interactive assessment workflows and responsive interfaces. | Next.js, React.js, Tailwind CSS |
-| [**Expense Tracker**](https://github.com/abhideveloper9753/Expense-Tracker) | Personal finance management application for tracking expenses, managing transactions, and maintaining spending records. | React.js, JavaScript, LocalStorage |
+| [**Expense Tracker**](https://github.com/abhideveloper9753/Expense-Tracker) | Personal finance management application for tracking expenses, managing transactions, and maintaining spending records. [Live Demo](https://front-end-expence-tracker.vercel.app//)| React.js, JavaScript, LocalStorage |
 
 
 ## 🧠 Problem Solving
